@@ -8,7 +8,7 @@ edition = "2018"
 [dependencies]
 clap = "2.33.0"
 structopt = "0.2.15"
-failure = "0.1.5"
+failure = "0.1.8"
 serde = { version = "1.0.89", features = ["derive"] }
 serde_json = "1.0.39"
 log = "0.4.6"
@@ -22,7 +22,7 @@ crossbeam-skiplist = { git = "https://github.com/crossbeam-rs/crossbeam.git", br
 [dev-dependencies]
 assert_cmd = "0.11"
 criterion = "0.3"
-crossbeam-utils = "0.6.5"
+crossbeam-utils = "0.8.1"
 predicates = "1.0.0"
 rand = "0.6.5"
 tempfile = "3.0.7"
